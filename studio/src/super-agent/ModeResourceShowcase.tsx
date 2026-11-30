@@ -38,6 +38,7 @@ import {
 import aaaAdventureArt from '../motion/game/hero-art/aaa-adventure.webp';
 import aaaCityArt from '../motion/game/hero-art/aaa-gta.webp';
 import aaaMythArt from '../motion/game/hero-art/aaa-wukong.webp';
+import aaaRacingArt from '../motion/game/hero-art/aaa-racing.webp';
 import indieOriArt from '../motion/game/hero-art/indie-ori.webp';
 import indieSeaOfStarsArt from '../motion/game/hero-art/indie-seaofstars.webp';
 import indieSilksongArt from '../motion/game/hero-art/indie-silksong.webp';
@@ -453,7 +454,7 @@ const MONEY_HERO_CARDS: ({ id: string; focus?: string; src?: undefined } | HeroF
 const EPIC_HERO_CARDS: ({ id: string; focus?: string; src?: undefined } | HeroFloatCard)[] = [
   { id: 'aaa-myth', src: aaaMythArt, focus: '15% 30%' },
   { id: 'indie-ori', src: indieOriArt },
-  { id: 'daily-drift-3d' },
+  { id: 'aaa-racing', src: aaaRacingArt },
   { id: 'indie-silksong', src: indieSilksongArt },
   { id: 'aaa-adventure', src: aaaAdventureArt, focus: '35% 8%' },
   { id: 'indie-seaofstars', src: indieSeaOfStarsArt },
