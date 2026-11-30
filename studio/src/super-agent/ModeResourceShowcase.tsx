@@ -35,13 +35,13 @@ import {
   localizedGameTitle,
   toGameResourceAttachment,
 } from '../motion/game/gameSuperAgent';
-import aaaAdventureArt from '../motion/game/hero-art/aaa-adventure.webp';
-import aaaCityArt from '../motion/game/hero-art/aaa-gta.webp';
-import aaaMythArt from '../motion/game/hero-art/aaa-wukong.webp';
-import aaaRacingArt from '../motion/game/hero-art/aaa-racing.webp';
-import indieOriArt from '../motion/game/hero-art/indie-ori.webp';
-import indieSeaOfStarsArt from '../motion/game/hero-art/indie-seaofstars.webp';
-import indieSilksongArt from '../motion/game/hero-art/indie-silksong.webp';
+import blackMythWukongArt from '../motion/game/hero-art/black-myth-wukong.webp';
+import forzaHorizon5Art from '../motion/game/hero-art/forza-horizon-5.webp';
+import gtaViArt from '../motion/game/hero-art/gta-vi.webp';
+import oriArt from '../motion/game/hero-art/ori.webp';
+import seaOfStarsArt from '../motion/game/hero-art/sea-of-stars.webp';
+import silksongArt from '../motion/game/hero-art/silksong.webp';
+import zeldaArt from '../motion/game/hero-art/zelda.webp';
 import moneyBallMatchArt from '../motion/game/hero-art/money-ball-match.webp';
 import moneyBlockBlastArt from '../motion/game/hero-art/money-block-blast.webp';
 import moneyCatchPiggyArt from '../motion/game/hero-art/money-catch-piggy.webp';
@@ -439,8 +439,10 @@ type HeroFloatCard = { id: string; src: string; focus?: string };
 /**
  * Hero display cards, by slot: 0-5 around the headline (1, 3 and 5 portrait), 6 the large
  * centerpiece above the switch. Money-making cards show popular viral templates (bundled art keeps the
- * hero look stable when template covers change); viral-game cards are original key art
- * generated for OpenDesign (no third-party game art) plus a 3D template. `focus` keeps the subject in frame.
+ * hero look stable when template covers change); viral-game cards are
+ * official third-party art of well-known hit games (GTA VI, Black Myth: Wukong, Zelda, Ori, Sea of Stars,
+ * Silksong, Forza Horizon 5; Forza is a Steam store screenshot), used by product decision on 2026-11-30 and
+ * owned by their publishers. `focus` keeps the subject in frame.
  */
 const MONEY_HERO_CARDS: ({ id: string; focus?: string; src?: undefined } | HeroFloatCard)[] = [
   { id: 'ball-match', src: moneyBallMatchArt },
@@ -452,13 +454,13 @@ const MONEY_HERO_CARDS: ({ id: string; focus?: string; src?: undefined } | HeroF
   { id: 'snow-dash-runner', focus: '50% 40%' },
 ];
 const EPIC_HERO_CARDS: ({ id: string; focus?: string; src?: undefined } | HeroFloatCard)[] = [
-  { id: 'aaa-myth', src: aaaMythArt, focus: '15% 30%' },
-  { id: 'indie-ori', src: indieOriArt },
-  { id: 'aaa-racing', src: aaaRacingArt },
-  { id: 'indie-silksong', src: indieSilksongArt },
-  { id: 'aaa-adventure', src: aaaAdventureArt, focus: '35% 8%' },
-  { id: 'indie-seaofstars', src: indieSeaOfStarsArt },
-  { id: 'aaa-city', src: aaaCityArt, focus: '0% 40%' },
+  { id: 'black-myth-wukong', src: blackMythWukongArt, focus: '15% 30%' },
+  { id: 'ori', src: oriArt },
+  { id: 'forza-horizon-5', src: forzaHorizon5Art },
+  { id: 'silksong', src: silksongArt },
+  { id: 'zelda', src: zeldaArt, focus: '35% 8%' },
+  { id: 'sea-of-stars', src: seaOfStarsArt },
+  { id: 'gta-vi', src: gtaViArt, focus: '0% 40%' },
 ];
 
 /** Hero batch for a theme: money-making templates for "money", everything else for "epic". */
