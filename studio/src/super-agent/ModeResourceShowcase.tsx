@@ -35,12 +35,12 @@ import {
   localizedGameTitle,
   toGameResourceAttachment,
 } from '../motion/game/gameSuperAgent';
-import aaaCityArt from '../motion/game/hero-art/aaa-city.webp';
-import aaaFantasyArt from '../motion/game/hero-art/aaa-fantasy.webp';
-import aaaHorrorArt from '../motion/game/hero-art/aaa-horror.webp';
-import aaaMythArt from '../motion/game/hero-art/aaa-myth.webp';
-import aaaSpyArt from '../motion/game/hero-art/aaa-spy.webp';
-import aaaWuxiaArt from '../motion/game/hero-art/aaa-wuxia.webp';
+import aaaAdventureArt from '../motion/game/hero-art/aaa-adventure.webp';
+import aaaCityArt from '../motion/game/hero-art/aaa-gta.webp';
+import aaaMythArt from '../motion/game/hero-art/aaa-wukong.webp';
+import indieOriArt from '../motion/game/hero-art/indie-ori.webp';
+import indieSeaOfStarsArt from '../motion/game/hero-art/indie-seaofstars.webp';
+import indieSilksongArt from '../motion/game/hero-art/indie-silksong.webp';
 import moneyBallMatchArt from '../motion/game/hero-art/money-ball-match.webp';
 import moneyBlockBlastArt from '../motion/game/hero-art/money-block-blast.webp';
 import moneyCatchPiggyArt from '../motion/game/hero-art/money-catch-piggy.webp';
@@ -451,13 +451,13 @@ const MONEY_HERO_CARDS: ({ id: string; focus?: string; src?: undefined } | HeroF
   { id: 'snow-dash-runner', focus: '50% 40%' },
 ];
 const EPIC_HERO_CARDS: ({ id: string; focus?: string; src?: undefined } | HeroFloatCard)[] = [
-  { id: 'aaa-myth', src: aaaMythArt, focus: '45% 40%' },
-  { id: 'aaa-horror', src: aaaHorrorArt },
+  { id: 'aaa-myth', src: aaaMythArt, focus: '15% 30%' },
+  { id: 'indie-ori', src: indieOriArt },
   { id: 'daily-drift-3d' },
-  { id: 'aaa-wuxia', src: aaaWuxiaArt },
-  { id: 'aaa-fantasy', src: aaaFantasyArt, focus: '40% 45%' },
-  { id: 'aaa-spy', src: aaaSpyArt },
-  { id: 'aaa-city', src: aaaCityArt, focus: '50% 55%' },
+  { id: 'indie-silksong', src: indieSilksongArt },
+  { id: 'aaa-adventure', src: aaaAdventureArt, focus: '35% 8%' },
+  { id: 'indie-seaofstars', src: indieSeaOfStarsArt },
+  { id: 'aaa-city', src: aaaCityArt, focus: '0% 40%' },
 ];
 
 /** Hero batch for a theme: money-making templates for "money", everything else for "epic". */
