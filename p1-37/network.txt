@@ -1,0 +1,8 @@
+Before (origin/main 4e51e6f55, http://127.0.0.1:5936), game mock-remix-webp (record cover = "cover.webp"):
+  GET /motion-api/games/mock-remix-webp/play/assets/cover.png -> 404 Not Found   (publish panel)
+After (fix/p1-37-publish-cover, http://127.0.0.1:5937), same game:
+  GET /motion-api/games/mock-remix-webp/play/cover.webp -> 200 OK                (publish panel)
+  no request matching "cover.png"
+After, game mock-no-cover (record cover = null): no cover request, placeholder shown.
+Mock: both games are injected into GET /motion-api/games by a local proxy and served from the built-in
+template snow-dash-runner's files (cover.webp exists, assets/cover.png does not), like a remix copy.
