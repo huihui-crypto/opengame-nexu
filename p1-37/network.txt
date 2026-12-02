@@ -1,8 +1,11 @@
-Before (origin/main 4e51e6f55, http://127.0.0.1:5936), game mock-remix-webp (record cover = "cover.webp"):
-  GET /motion-api/games/mock-remix-webp/play/assets/cover.png -> 404 Not Found   (publish panel)
+Viewport 1440x900. Path: Super Agent chat for the game (left) -> game opened on the right -> Publish tab.
+Game a1589696… is a real remix of the built-in template snow-dash-runner (created through POST /games/snow-dash-runner/remix
+in an isolated data dir; record cover = cover.webp). The chat messages are mock (written into the chat file, no agent run).
+
+Before (origin/main 36c18ffe1, http://127.0.0.1:5936), publish panel:
+  GET /motion-api/games/a1589696-bc61-471b-9056-2822cbea917c/play/assets/cover.png -> 404   hero: placeholder
 After (fix/p1-37-publish-cover, http://127.0.0.1:5937), same game:
-  GET /motion-api/games/mock-remix-webp/play/cover.webp -> 200 OK                (publish panel)
-  no request matching "cover.png"
-After, game mock-no-cover (record cover = null): no cover request, placeholder shown.
-Mock: both games are injected into GET /motion-api/games by a local proxy and served from the built-in
-template snow-dash-runner's files (cover.webp exists, assets/cover.png does not), like a remix copy.
+  hero img = /motion-api/games/a1589696-bc61-471b-9056-2822cbea917c/play/cover.webp -> 200  no cover.png request
+After, game 58126046… (second remix, cover removed, record cover = null; mock): hero placeholder, publish panel sends no
+  cover request. (The chat's deliverable card still probes assets/cover.png then cover.webp for this game — that is
+  ArtifactDeliverableCard's own fallback chain, not the publish panel.)
